@@ -1,4 +1,4 @@
-const FORM_ENDPOINT_AJAX = "https://formsubmit.co/ajax/spaceagency3.sa3@gmail.com";
+const FORM_ENDPOINT_AJAX = "https://formsubmit.co/ajax/0265c92514068bbfddcb567c8c0e75a2";
 
 (function () {
   const form = document.getElementById("signup");
