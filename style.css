@@ -16,6 +16,7 @@ main, footer {
 main { padding-top: 24px; }
 
 img { max-width: 100%; height: auto; display: block; }
+.key-art { max-width: 560px; margin: 0 auto; }
 
 h1, h2 {
   font-family: Georgia, "Times New Roman", serif;
