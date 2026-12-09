@@ -25,13 +25,13 @@ const FORM_ENDPOINT_AJAX = "https://formsubmit.co/ajax/0265c92514068bbfddcb567c8
       if (res.ok && (data.success === true || data.success === "true")) {
         form.hidden = true;
         status.className = "status ok";
-        status.textContent = "Thanks — I'll email you when the Steam page is up.";
+        status.textContent = "Got it. I'll email you when the Steam page is up.";
         return;
       }
       throw new Error("bad response");
     } catch (err) {
       status.className = "status err";
-      status.textContent = "Sorry, that didn't go through. Please try again in a bit, or email me at spaceagency3.sa3@gmail.com.";
+      status.textContent = "That didn't go through. Try again in a bit, or email me at spaceagency3.sa3@gmail.com.";
       button.disabled = false;
       button.textContent = "Notify me";
     }

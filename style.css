@@ -7,16 +7,34 @@ body {
   font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 
+:root {
+  --pad-l: max(20px, env(safe-area-inset-left));
+  --pad-r: max(20px, env(safe-area-inset-right));
+}
+
 main, footer {
   max-width: 880px;
   margin: 0 auto;
-  padding: 0 20px;
 }
 
 main { padding-top: 24px; }
+main > :not(header) { margin-left: var(--pad-l); margin-right: var(--pad-r); }
+header .tagline, footer { padding-left: var(--pad-l); padding-right: var(--pad-r); }
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
 
 img { max-width: 100%; height: auto; display: block; }
-.key-art { max-width: 560px; margin: 0 auto; }
+.key-art { max-width: 560px; margin: 0 auto; background: #000; }
 
 h1, h2 {
   font-family: Georgia, "Times New Roman", serif;
@@ -27,7 +45,7 @@ h1, h2 {
 h1 { font-size: 2rem; margin: 20px 0 4px; }
 h2 { font-size: 1.4rem; margin: 40px 0 10px; }
 
-.tagline { margin: 0 0 8px; color: #b8b8b0; }
+.tagline { margin: 12px 0 0; color: #b8b8b0; text-align: center; }
 
 a { color: #8fc1ff; }
 a:hover { color: #b9d8ff; }
@@ -55,8 +73,10 @@ label { display: block; font-size: 0.95rem; margin-bottom: 4px; }
 
 input[type=email] {
   flex: 1 1 240px;
+  min-height: 48px;
   font: inherit;
-  padding: 8px 10px;
+  font-size: 16px;
+  padding: 10px 12px;
   color: #f2f2ec;
   background: #0d0e10;
   border: 1px solid #55585e;
@@ -65,7 +85,10 @@ input[type=email] {
 
 button {
   font: inherit;
-  padding: 8px 18px;
+  font-size: 16px;
+  font-weight: 600;
+  min-height: 48px;
+  padding: 10px 22px;
   color: #111;
   background: #e8e4d8;
   border: 1px solid #e8e4d8;
@@ -103,14 +126,25 @@ figcaption { font-size: 0.9rem; color: #a6a69e; margin-top: 4px; }
 
 @media (max-width: 640px) {
   body { font-size: 16px; }
+  :root { --pad-l: max(16px, env(safe-area-inset-left)); --pad-r: max(16px, env(safe-area-inset-right)); }
+  main { padding-top: 0; }
+  .key-art { max-width: none; width: 100%; }
+  .tagline { margin-top: 10px; font-size: 0.95rem; }
+  .signup { margin-top: 12px; padding: 2px 16px 16px; }
+  .signup h2 { font-size: 1.25rem; margin: 12px 0 6px; }
+  .row { flex-direction: column; flex-wrap: nowrap; }
+  input[type=email], button { width: 100%; flex: none; }
+  h2 { margin-top: 32px; }
   .shots { grid-template-columns: 1fr; }
-  h1 { font-size: 1.7rem; }
+  main > h1 { font-size: 1.7rem; margin-top: 24px; }
 }
+
+html, body { overflow-x: hidden; }
 
 footer {
   margin-top: 48px;
   padding-top: 16px;
-  padding-bottom: 32px;
+  padding-bottom: max(32px, env(safe-area-inset-bottom));
   border-top: 1px solid #2a2c30;
   font-size: 0.9rem;
   color: #9a9a93;

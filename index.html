@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Space Agency 3</title>
-<meta name="description" content="Space Agency 3 is a 2D spaceflight and rocket-building game for PC by Jacob Labagh. Leave your email to hear once when the Steam page is up.">
+<meta name="description" content="Space Agency 3 is a 2D spaceflight sandbox for PC that I'm making. Leave your email and I'll tell you when the Steam page is up.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Space Agency 3">
-<meta property="og:description" content="A 2D spaceflight and rocket-building game for PC. Leave your email and I'll tell you once when the Steam page is up.">
+<meta property="og:description" content="A 2D spaceflight sandbox for PC that I'm making. Leave your email and I'll tell you when the Steam page is up.">
 <meta property="og:image" content="img/key-art.jpg">
 <link rel="icon" type="image/png" href="img/icon.png">
 <link rel="stylesheet" href="style.css">
@@ -15,16 +15,16 @@
 <body>
 <main>
   <header>
-    <img class="key-art" src="img/key-art.jpg" width="1200" height="1073" alt="Space Agency 3 key art with the game's title.">
-    <h1>Space Agency 3</h1>
-    <p class="tagline">A 2D spaceflight and rocket-building game for PC.</p>
+    <img class="key-art" src="img/key-art.jpg" width="1116" height="882" alt="Space Agency 3 key art with the game's title.">
+    <h1 class="sr-only">Space Agency 3</h1>
+    <p class="tagline">A 2D spaceflight sandbox for PC.</p>
   </header>
 
   <section class="signup" aria-labelledby="signup-heading">
-    <h2 id="signup-heading">Get told when it's on Steam</h2>
-    <p>The Steam page isn't up yet. Leave your email and I'll send you one message when it is, so you can wishlist it.</p>
+    <h2 id="signup-heading">Want an email when it's on Steam?</h2>
+    <p>The Steam page isn't up yet. Put your email in and I'll email you when it is, so you can wishlist it.</p>
     <form id="signup" method="POST" action="https://formsubmit.co/0265c92514068bbfddcb567c8c0e75a2">
-      <label for="email">Email address</label>
+      <label for="email">Your email</label>
       <div class="row">
         <input id="email" name="email" type="email" required autocomplete="email" placeholder="you@example.com">
         <button type="submit">Notify me</button>
@@ -39,22 +39,14 @@
       </div>
     </form>
     <p id="signup-status" class="status" role="status" aria-live="polite"></p>
-    <p class="small">I'll only use your address to tell you when the Steam page is live. No newsletter, and it isn't shared.</p>
+    <p class="small">I'll only use your email to tell you when the Steam page is up. No newsletter, and I won't share it.</p>
   </section>
 
   <section aria-labelledby="what-heading">
-    <h2 id="what-heading">What it is</h2>
-    <p>Space Agency 3 is a game about building rockets and flying them around a small solar system, in 2D. I'm making it on my own.</p>
-    <ul>
-      <li>You build rockets part by part in the Vehicle Assembly Building. There are 63 parts: capsules, probe cores, tanks, liquid engines, solid boosters, RCS, decouplers, fairings, heat shields, parachutes, landing legs, rover wheels, fins and a launch escape system. Parts snap together, there's mirror symmetry, and the staging column is editable.</li>
-      <li>Thrust comes from where parts actually sit, so an off-centre engine will torque the craft. You've got gimbal, reaction wheels, RCS and SAS to keep it pointed.</li>
-      <li>Orbits are real Kepler orbits with patched conics. Time warp goes up to 1,000,000x, and a Navigate To planner marks your transfer burns.</li>
-      <li>Reentry heating can burn up a capsule without a heat shield. Parachutes and splashdowns bring your Ursanauts home.</li>
-      <li>There are eight landable worlds in the Ursa System: Ursa, Kraz, Dictus, Silvenus, Heb, Kryos, Nyx and Erebus. On EVA you can walk, use a jetpack, plant flags and scan things. You can also drive rovers.</li>
-      <li>Scanning strange sites leads you to the Hebari, an ancient people who left behind a Monolith and a glyph script you decode.</li>
-    </ul>
-    <p>It's single-player, for PC (Windows), and made in Godot 4. It started about seven years ago as a Scratch project, and I've since rebuilt it in Godot.</p>
-    <p>It's planned for Steam Early Access on January 13, 2027. That date can still move.</p>
+    <h2 id="what-heading">About the game</h2>
+    <p>I'm Jacob. I'm an aerospace engineering student, and I've been building a game called Space Agency 3. I started the game on Scratch seven years ago and have since rebuilt it in Godot.</p>
+    <p>It's a 2D spaceflight sandbox where you build rockets, explore different worlds, and find a few hidden things along the way. It's single player and for Windows.</p>
+    <p>Early Access on Steam is planned for January 13, 2027.</p>
   </section>
 
   <section aria-labelledby="shots-heading">
